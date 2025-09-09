@@ -396,7 +396,7 @@ export default function AgentDetail({ params }: { params: { id: string } }) {
                     <div className="ml-4 text-gray-400 text-sm">AI エージェント デモ</div>
                   </div>
                   <div className="text-green-400 font-mono text-sm">
-                    <div className="mb-2">$ ai-agent --query "売上データを分析して"</div>
+                    <div className="mb-2">$ ai-agent --query &quot;売上データを分析して&quot;</div>
                     <div className="text-white mb-2">Processing your request...</div>
                     <div className="text-blue-400 mb-2">✓ データを読み込み中</div>
                     <div className="text-blue-400 mb-2">✓ 分析を実行中</div>

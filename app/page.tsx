@@ -104,6 +104,7 @@ export default function Home() {
             alt="Background" 
             className="w-full h-full object-cover"
           />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
         </div>
         
         <div className="container mx-auto px-6 text-center relative">
@@ -480,7 +481,7 @@ export default function Home() {
                   AI・生成AI専門カリキュラム
                 </h3>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                  最新ツールの"正しい使い方"を厳選し、実務で再現できる型を配布。プロンプト設計から自動化実装まで、段階的に学べる体系化されたカリキュラムです。
+                  最新ツールの&quot;正しい使い方&quot;を厳選し、実務で再現できる型を配布。プロンプト設計から自動化実装まで、段階的に学べる体系化されたカリキュラムです。
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-start">
@@ -524,7 +525,7 @@ export default function Home() {
                   本格プログラミング実装
                 </h3>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                  基礎→API連携→運用まで、"動かし続ける"実装力を獲得。例外処理やログ管理まで含めた、現場レベルの開発スキルを身につけます。
+                  基礎→API連携→運用まで、&quot;動かし続ける&quot;実装力を獲得。例外処理やログ管理まで含めた、現場レベルの開発スキルを身につけます。
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-start">
@@ -578,7 +579,7 @@ export default function Home() {
                   コミュニティ学習環境
                 </h3>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                  Discordで"詰まりを最短で解消"し、成果物を積み上げる。質問し放題の環境で、挫折せずに継続的な成長を実現できます。
+                  Discordで&quot;詰まりを最短で解消&quot;し、成果物を積み上げる。質問し放題の環境で、挫折せずに継続的な成長を実現できます。
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-start">
@@ -984,7 +985,7 @@ export default function Home() {
                   「学んだけど使えない」「時間だけが過ぎていく」そんな経験はもう終わりです。
                 </p>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                  このサロンでは、<strong className="text-blue-600">学んだその日から実践できる</strong>実用的なスキルを身につけられます。週3〜5時間の学習で、"動く成果物"が確実に積み上がっていきます。
+                  このサロンでは、<strong className="text-blue-600">学んだその日から実践できる</strong>実用的なスキルを身につけられます。週3〜5時間の学習で、&quot;動く成果物&quot;が確実に積み上がっていきます。
                 </p>
                 <p className="text-lg text-gray-700 mb-8 leading-relaxed">
                   作業時間の削減・社内評価アップ・副業の受注力向上・ポートフォリオ充実を現実のものにしましょう。
