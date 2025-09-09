@@ -97,42 +97,43 @@ export default function Home() {
       </header>
 
       {/* ヒーローセクション */}
-      <section className="pt-32 pb-40 min-h-screen relative overflow-hidden flex items-center">
-        <div className="absolute inset-0">
-          <img 
-            src="/images/hero-bg.jpg" 
-            alt="Background" 
-            className="w-full h-full object-cover"
-          />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
+      <section className="pt-32 pb-20 min-h-screen relative overflow-hidden flex items-center">
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-purple-50">
+          <div className="absolute top-0 right-0 w-96 h-96 bg-blue-100 rounded-full opacity-30 blur-3xl"></div>
+          <div className="absolute bottom-0 left-0 w-96 h-96 bg-purple-100 rounded-full opacity-30 blur-3xl"></div>
         </div>
         
         <div className="container mx-auto px-6 text-center relative">
-          <div className="fade-in bg-black/40  rounded-3xl p-16 max-w-4xl mx-auto">
-            <h1 className="backdrop-blur-md text-6xl md:text-6xl font-black mb-8 leading-tight text-white drop-shadow-lg">
-              AI×プログラミングサロン
+          <div className="fade-in">
+            <h1 className="text-6xl md:text-7xl font-black mb-8 leading-tight">
+              <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                AI×プログラミング
+              </span>
+              <br />
+              <span className="text-gray-900">サロン</span>
             </h1>
-            <p className="text-xl md:text-2xl text-white mb-12 drop-shadow-md backdrop-blur-md">
-              <span className="text-yellow-300 font-bold">未来のスキル</span>を身につけ、<span className="text-cyan-300 font-bold">キャリアを加速</span>させよう
+            <p className="text-xl md:text-2xl text-gray-700 mb-12">
+              <span className="text-blue-600 font-bold">未来のスキル</span>を身につけ、
+              <span className="text-purple-600 font-bold">キャリアを加速</span>させよう
             </p>
             
             <div className="mb-12">
-              <button className="bg-blue-500 hover:bg-blue-600 text-white px-10 py-5 text-xl font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300">
-                <i className="fas fa-heart mr-2"></i>今すぐ始める
+              <button className="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-10 py-5 text-xl font-bold rounded-full shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                今すぐ始める
               </button>
             </div>
 
-            <div className="backdrop-blur-md flex justify-center gap-8 text-base text-white">
+            <div className="flex justify-center gap-8 text-base text-gray-600">
               <div className="flex items-center">
-                <i className="fas fa-users text-cyan-300 mr-2 text-lg"></i>
+                <i className="fas fa-users text-blue-500 mr-2 text-lg"></i>
                 <span>コミュニティ学習</span>
               </div>
               <div className="flex items-center">
-                <i className="fas fa-brain text-purple-300 mr-2 text-lg"></i>
+                <i className="fas fa-brain text-purple-500 mr-2 text-lg"></i>
                 <span>AI専門カリキュラム</span>
               </div>
               <div className="flex items-center">
-                <i className="fas fa-code text-green-300 mr-2 text-lg"></i>
+                <i className="fas fa-code text-green-500 mr-2 text-lg"></i>
                 <span>実践プログラミング</span>
               </div>
             </div>
